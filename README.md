@@ -6,9 +6,6 @@ I build AI systems, backend platforms, and fintech products that solve real busi
 - Scalable APIs, Microservices, Product Development, Backend and Internal developer tools and automation
 - Cloud architecture and DevOps
 
-## Let’s connect
-- LinkedIn: https://www.linkedin.com/in/snagrare
-- Website: https://www.shubhamnagrare.com
-  
+## Let’s connect - shubmnagrare@gmail.com
 ---
 Thanks for visiting my profile!
